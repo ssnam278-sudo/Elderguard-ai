@@ -1,0 +1,9 @@
+.env
+data/
+.yolo_config/
+*.pt
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
